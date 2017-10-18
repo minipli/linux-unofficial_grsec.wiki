@@ -2,7 +2,7 @@
 
 ## What's this repo all about?
 
-This repository keeps the [last](https://grsecurity.net/passing_the_baton.php) publicly available [grsecurity](https://grsecurity.net/)&trade; test patch alive by forward-porting it to newer kernel versions. It is therefore no longer an _official_ version of the grsecurity&trade; patch, hence the branding "unofficial".
+This repository keeps the [last](https://grsecurity.net/passing_the_baton.php) publicly available [grsecurity](https://grsecurity.net/)&reg; test patch alive by forward-porting it to newer kernel versions. It is therefore no longer an _official_ version of the grsecurity&reg; patch, hence the branding "unofficial".
 
 
 ## This repo looks like an outdated version of vanilla Linux only. Where's the unofficial grsec port?!?
@@ -32,7 +32,7 @@ No, not really. It's just about keeping the last state alive by merging in the l
 
 ## Will this port include additional backports of security relevant fixes, like grsecurity used to do?
 
-No. This repository just keeps track of the [v4.9 upstream stable tree](https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable.git/log/?h=linux-4.9.y). No further security fixes beyond what was included in the last grsecurity patch already.
+No. This repository just keeps track of the [v4.9 upstream stable tree](https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable.git/log/?h=linux-4.9.y). No further security fixes beyond what was already included in the last grsecurity patch.
 
 ## How to get the latest version?
 
@@ -60,7 +60,7 @@ Please open an [issue](https://github.com/minipli/linux-unofficial_grsec/issues)
 
 ## Who are you and why are you doing this?
 
-I'm a long time [PaX](https://pax.grsecurity.net/) and [grsecurity](https://grsecurity.net/)&trade; user, occasional contributor that misses the public availability of the test patch. It contains many security features that are lacking in Linux; that won't end up upstream in a foreseeable future. But, instead of complaining, I keep this code base alive -- mainly for personal use but also for others to spare them the porting work. So my main intentions are selfish -- I want an up2date grsec patched kernel. But I also don't want to leave others, that are unable to do the porting themselves, in the dark. For them this repository might be a suitable alternative instead of falling back to the security provided by vanilla Linux.
+I'm a long time [PaX](https://pax.grsecurity.net/) and [grsecurity](https://grsecurity.net/)&reg; user, occasional contributor that misses the public availability of the test patch. It contains many security features that are lacking in Linux; that won't end up upstream in a foreseeable future. But, instead of complaining, I keep this code base alive -- mainly for personal use but also for others to spare them the porting work. So my main intentions are selfish -- I want an up2date grsec patched kernel. But I also don't want to leave others, that are unable to do the porting themselves, in the dark. For them this repository might be a suitable alternative instead of falling back to the security provided by vanilla Linux.
 
 
 ## Can I trust you?
